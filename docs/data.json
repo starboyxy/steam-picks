@@ -37,7 +37,7 @@
   {
     "appid": 3333850,
     "name": "Arkheron",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1795796339",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1795896542",
     "short_description": "《Arkheron》是一款快节奏团队 PvP 游戏。装备将赋予玩家各种强力技能，自由组合打造独特战术，凭借操作与创意克敌制胜，一路向高塔顶端进发。每局游戏都是全新的挑战，唯有随机应变、奋战到底，掌握更多组合，方能制胜。",
     "is_free": false,
     "price": "¥ 88.00",
@@ -50,23 +50,6 @@
     "release_date": "2026 年 11 月 27 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/3333850"
-  },
-  {
-    "appid": 5066090,
-    "name": "Piece and Quiet: A Stained Glass Restoration",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/23b4b035b5df4c14ca37bc06f7eab145dda78036/header.jpg?t=1795791552",
-    "short_description": "一款温馨治愈的第一人称游戏，带你修复彩绘玻璃。在轻松惬意的氛围中，清理布满灰尘的碎片，根据形状和颜色将它们拼合起来，让山间废弃教堂中的六扇精美彩窗重现昔日光彩。解锁魔法升级，按照自己的节奏慢慢修复，没有时间限制，也不会失败。",
-    "is_free": false,
-    "price": "¥ 31.50",
-    "original_price": "¥ 35.00",
-    "discount_percent": 10,
-    "genres": [
-      "休闲",
-      "模拟"
-    ],
-    "release_date": "2026 年 11 月 27 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5066090"
   },
   {
     "appid": 4704000,
@@ -85,6 +68,24 @@
     "release_date": "2026 年 11 月 26 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/4704000"
+  },
+  {
+    "appid": 4370210,
+    "name": "裂脑轮回",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370210/29f86a394cace3e941711ec241b27d4ea0e10fc5/header_schinese.jpg?t=1795705312",
+    "short_description": "你和朋友困在了一个身体里！ 这是一款合作冒险游戏，你们需要学会同时控制一个角色，勇闯精神世界，揭穿轮回这个巨型建筑的阴谋！沟通将是成功的关键！",
+    "is_free": false,
+    "price": "¥ 25.20",
+    "original_price": "¥ 28.00",
+    "discount_percent": 10,
+    "genres": [
+      "冒险",
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2026 年 11 月 26 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4370210"
   },
   {
     "appid": 4253570,
@@ -123,6 +124,25 @@
     "store_url": "https://store.steampowered.com/app/5057800"
   },
   {
+    "appid": 4009490,
+    "name": "极地车旅",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4009490/aed480407ed537b798a2dfa23ec840b4507a2b64/header.jpg?t=1795610102",
+    "short_description": "在北极探索求生，你的车是维系生命的唯一依靠。《Arctic Drive》是一款支持1-4人合作的生存模拟游戏，舞台是程序化生成的冬季荒野。搜寻物资、修理座驾，载上一切继续前行，心中只剩一个希望：外面某处一定有安全之地。",
+    "is_free": false,
+    "price": "¥ 58.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "冒险",
+      "竞速",
+      "模拟",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 11 月 25 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4009490"
+  },
+  {
     "appid": 5472080,
     "name": "SHRED A BILLION",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795766675",
@@ -157,21 +177,5 @@
     "release_date": "2026 年 11 月 24 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/5527800"
-  },
-  {
-    "appid": 4990940,
-    "name": "PC Store Together",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990940/ed4ad9ac6b819d4ea1a94ea3cbfdc919713ab0da/header.jpg?t=1795715421",
-    "short_description": "和朋友一起经营电脑商店！组装和维修电脑，诊断故障，补充货架库存，制定价格，销售硬件和定制电脑，服务顾客，管理订单，升级店铺，解锁新配件，一起发展你们的生意。",
-    "is_free": false,
-    "price": "¥ 38.25",
-    "original_price": "¥ 45.00",
-    "discount_percent": 15,
-    "genres": [
-      "独立"
-    ],
-    "release_date": "2026 年 11 月 24 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4990940"
   }
 ]
