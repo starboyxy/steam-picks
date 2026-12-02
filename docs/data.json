@@ -1,21 +1,165 @@
 [
   {
-    "appid": 2540650,
-    "name": "Keyframes",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2540650/header.jpg?t=1796142284",
-    "short_description": "After chance meetings in your second year of college, decide how you want to spend the last two years of undergrad with your friends— both old and new— in this partially customizable amare visual novel.",
+    "appid": 5575420,
+    "name": "Put Out The Sun",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796247040",
+    "short_description": "Put Out The Sun 是一款合作增量游戏，工作只有一项，而且相当离谱：扑灭一颗恒星。化身四臂外星人班组登陆太阳，连吐带滋把它浇灭；挖冰、铺传送带、架炮塔，把一切统统自动化，直到最后一丝火光熄灭。支持 1-6 人。",
     "is_free": false,
-    "price": "¥ 87.00",
+    "price": "¥ 30.60",
+    "original_price": "¥ 36.00",
+    "discount_percent": 15,
+    "genres": [
+      "模拟",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 12 月 2 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5575420"
+  },
+  {
+    "appid": 4264410,
+    "name": "拍点剧场 - STEP THEATER",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264410/97c91cd4d1211c34521f0046b89a3ecca3091767/header_schinese.jpg?t=1796226030",
+    "short_description": "欢迎来到拍点剧场！《拍点剧场》是一款令人心情雀跃的节奏游戏。跟着节拍踏步，让故事不断展开，一起让剧目成功上映吧！快来享受这场可爱又缤纷的故事演出！",
+    "is_free": false,
+    "price": "¥ 22.36",
+    "original_price": "¥ 26.95",
+    "discount_percent": 17,
+    "genres": [
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2026 年 12 月 2 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4264410"
+  },
+  {
+    "appid": 1209970,
+    "name": "无光绝境",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1209970/961a51f0d1a740d42f5b55c988d15aee1ade0ac6/header_schinese.jpg?t=1796253882",
+    "short_description": "《无光绝境》是一款基于开放世界的生存冒险游戏，它将带你探索火星深处的谜团。你可以单人游玩，也可以与朋友进行最多4人的联机合作，共同搜寻失踪的探险队。因地制宜，定制工具，升级基地，甚至可能要接纳变异，从而在这个怪诞的外星世界生存下去。",
+    "is_free": false,
+    "price": "¥ 56.70",
+    "original_price": "¥ 63.00",
+    "discount_percent": 10,
+    "genres": [
+      "动作",
+      "冒险",
+      "休闲",
+      "独立",
+      "角色扮演",
+      "模拟",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 12 月 2 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/1209970"
+  },
+  {
+    "appid": 4544310,
+    "name": "《都市：天际线2》公园探险",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544310/8bf55290e4a427de49903091901332bc85afe9a0/header_schinese.jpg?t=1796220337",
+    "short_description": "用“Park Adventures”建造符合你城市档次的公园。此DLC引入了模块化的城市公园、动物园、自然保护区和游乐园，并配有新地图和超过100个资产。",
+    "is_free": false,
+    "price": "¥ 88.00",
     "original_price": "",
     "discount_percent": 0,
     "genres": [
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 2 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4544310"
+  },
+  {
+    "appid": 3714450,
+    "name": "潜渊症 Barotrauma：港以为家扩展包",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3714450/f360c2fb38b5263fdec8dc629bd576476ebe9e52/header_schinese.jpg?t=1796219297",
+    "short_description": "“港以为家”是《Barotrauma》的一个主要扩展包。它包含对前哨站的拥有权、建筑和管理等功能，以及一个神秘的新派系：遗族，他们正在撼动木卫二快乐水手的世界。",
+    "is_free": false,
+    "price": "¥ 69.30",
+    "original_price": "¥ 77.00",
+    "discount_percent": 10,
+    "genres": [
+      "动作",
+      "独立",
+      "模拟",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 2 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/3714450"
+  },
+  {
+    "appid": 4854120,
+    "name": "Ski Lines：滑雪道地图",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854120/cdb7921b71f4e42f019efb55062189e5b5b8fc97/header_schinese.jpg?t=1796166014",
+    "short_description": "Ski Lines 是一款极简风格的策略模拟游戏，你将亲手设计并管理一座不断扩张的滑雪场地图。绘制不同难度的雪道，建造缆车，把车站、山顶、观景点、餐厅、山间小屋和救援点连接起来。随着每天都有新的地点开放、更多滑雪者抵达，交通压力也会持续增加。合理分配有限资源，升级设施，使用造雪机扩展可滑区域，清理树林开辟新路线，并不断重新规划网络、解决拥堵。你能让整座滑雪场顺畅运行多久？每一次新的连接都会改变山上的流动方式，也可能带来意想不到的新瓶颈与挑战。",
+    "is_free": false,
+    "price": "¥ 40.50",
+    "original_price": "¥ 45.00",
+    "discount_percent": 10,
+    "genres": [
       "休闲",
       "独立",
-      "抢先体验"
+      "模拟",
+      "体育",
+      "策略"
     ],
     "release_date": "2026 年 12 月 1 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/2540650"
+    "store_url": "https://store.steampowered.com/app/4854120"
+  },
+  {
+    "appid": 4414620,
+    "name": "Book Nook",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/1110511aa5a8e7a369a617220f0d384fc3d06154/header.jpg?t=1796252262",
+    "short_description": "在 Book Nook 中，一步一步拼出迷你场景。摆放家具、装饰和细小道具，完成每一个温馨角落。无需压力与计时器，享受所有细节归位时的踏实感，感受每个Book Nook里蕴含的故事。",
+    "is_free": false,
+    "price": "¥ 31.20",
+    "original_price": "¥ 39.00",
+    "discount_percent": 20,
+    "genres": [
+      "休闲"
+    ],
+    "release_date": "2026 年 12 月 1 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4414620"
+  },
+  {
+    "appid": 5061290,
+    "name": "Roll for Order: Sort Every Set!",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061290/34bc2794be3b2c7865c208f6c13e07fea0be9579/header.jpg?t=1796147783",
+    "short_description": "一款温馨的第一人称整理游戏，背景设在杂乱的80年代地下室。寻找散落的数千颗骰子，识别它们所属的套组，并放回正确的展示柜。单人或合作游玩，选择奇幻职业，解锁魔法能力，让整理变得更轻松。",
+    "is_free": false,
+    "price": "¥ 19.80",
+    "original_price": "¥ 22.00",
+    "discount_percent": 10,
+    "genres": [
+      "休闲",
+      "独立",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 1 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5061290"
+  },
+  {
+    "appid": 2849750,
+    "name": "KILLDOZER SIMULATOR",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/ae58b32f43efeb8b3f110ddf4958acf89e6cf3c7/header.jpg?t=1796145890",
+    "short_description": "一款俯视角破坏类 Roguelite 游戏。推倒宿怨清单上的每一栋建筑，让热闹的小镇反噬自身：加油站和丙烷罐会炸飞赶来阻止你的义警、警察和士兵。局与局之间，用新的装甲、枪械和挂载打造并改装你的 Killdozer。",
+    "is_free": false,
+    "price": "¥ 28.80",
+    "original_price": "¥ 32.00",
+    "discount_percent": 10,
+    "genres": [
+      "动作",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 1 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2849750"
   },
   {
     "appid": 5279840,
@@ -32,156 +176,5 @@
     "release_date": "2026 年 12 月 1 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/5279840"
-  },
-  {
-    "appid": 4742120,
-    "name": "王国：两位君主 - 法老之地",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4742120/515db9cf5892df50036dcc659fb7e67569e0ef39/header_schinese.jpg?t=1796137558",
-    "short_description": "《法老之地》是横版微策略游戏《王国：两位君主》的DLC。在以古埃及为灵感的世界中深入帝王谷冒险，探索强大神明的领域，揭开席卷整片大地的混乱之源。",
-    "is_free": false,
-    "price": "¥ 35.10",
-    "original_price": "¥ 39.00",
-    "discount_percent": 10,
-    "genres": [
-      "冒险",
-      "独立",
-      "模拟",
-      "策略"
-    ],
-    "release_date": "2026 年 12 月 1 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4742120"
-  },
-  {
-    "appid": 3161310,
-    "name": "Hela：鼠鼠奇旅",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796126887",
-    "short_description": "在这场迷人的3D合作冒险中，以一只勇敢小老鼠的视角观察这个世界。探索取材于瑞典北部的绝美自然风光，解开各式谜题，在这片温情故事与山野美景交织的土地上，化身传递善意的小小力量。",
-    "is_free": false,
-    "price": "¥ 74.80",
-    "original_price": "¥ 88.00",
-    "discount_percent": 15,
-    "genres": [
-      "动作",
-      "冒险",
-      "休闲",
-      "独立",
-      "角色扮演",
-      "模拟",
-      "体育",
-      "免费开玩"
-    ],
-    "release_date": "2026 年 12 月 1 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3161310"
-  },
-  {
-    "appid": 3601810,
-    "name": "Clear the Snow",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3601810/9bee721922715b6925fdbb01a7faf1dbb6b5ec9b/header.jpg?t=1796131317",
-    "short_description": "与最多 4 位好友一起游戏，帮助清除城市积雪。使用铲子、吹雪机和重型机械协同工作，完成任务并升级装备。享受温馨的冬季氛围，以及自由自在的游戏方式！",
-    "is_free": false,
-    "price": "¥ 20.00",
-    "original_price": "¥ 25.00",
-    "discount_percent": 20,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 11 月 30 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3601810"
-  },
-  {
-    "appid": 3509380,
-    "name": "格林堡",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/f65b5ac818510f1f1863edfc62059f5c12e6e9f9/header_schinese.jpg?t=1796051909",
-    "short_description": "《格林堡》是一款以噩梦童话为背景的肉鸽骰子构筑游戏。寻找道具、投掷骰子并优化你的构筑，打出巨额伤害。在诅咒之城中杀出一条血路，直抵公主面前。然后，终结她。",
-    "is_free": false,
-    "price": "¥ 38.35",
-    "original_price": "¥ 59.00",
-    "discount_percent": 35,
-    "genres": [
-      "冒险",
-      "独立",
-      "角色扮演"
-    ],
-    "release_date": "2026 年 11 月 30 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3509380"
-  },
-  {
-    "appid": 4264000,
-    "name": "猎户座之蓝",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/5f85f3641b4ee7866240e49ef1b618d17b8d0c47/header_schinese.jpg?t=1795993723",
-    "short_description": "《猎户座之蓝》是一款在美丽的海洋星球上钓鱼、用钓到的鱼制作家具和工具，并与居民成为朋友的治愈系钓鱼生活游戏。 你既可以亲自享受钓鱼，也可以开启放置模式，轻松享受游戏节奏。 在这颗宁静的星球上，打造属于你自己的生活吧。",
-    "is_free": false,
-    "price": "¥ 53.55",
-    "original_price": "¥ 63.00",
-    "discount_percent": 15,
-    "genres": [
-      "冒险",
-      "休闲",
-      "独立",
-      "角色扮演",
-      "模拟",
-      "体育"
-    ],
-    "release_date": "2026 年 11 月 29 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4264000"
-  },
-  {
-    "appid": 5165390,
-    "name": "HOOD",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165390/791314f1b6f027b35f649b453ce93cf249e93bd5/header.jpg?t=1795803273",
-    "short_description": "当地帮派害你丢了那份破工作。在这座充满无限可能的都市丛林里，你的生存本能瞬间觉醒——为了保住头顶这片遮风挡雨的屋檐，单枪匹马或拉上好兄弟一起想办法搞钱吧。",
-    "is_free": false,
-    "price": "¥ 22.40",
-    "original_price": "¥ 28.00",
-    "discount_percent": 20,
-    "genres": [
-      "独立",
-      "模拟",
-      "抢先体验"
-    ],
-    "release_date": "2026 年 11 月 27 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5165390"
-  },
-  {
-    "appid": 3224600,
-    "name": "Am I Nima",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
-    "short_description": "《Am I Nima》是一款心理恐怖游戏，你必须想方设法让你的母亲相信你确实是她的女儿妮玛。在脑海中组词造句，跟母亲交流并赢得她的信任。",
-    "is_free": false,
-    "price": "¥ 56.70",
-    "original_price": "¥ 63.00",
-    "discount_percent": 10,
-    "genres": [
-      "冒险",
-      "独立"
-    ],
-    "release_date": "2026 年 11 月 27 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3224600"
-  },
-  {
-    "appid": 3333850,
-    "name": "Arkheron",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796087966",
-    "short_description": "《Arkheron》是一款快节奏团队 PvP 游戏。装备将赋予玩家各种强力技能，自由组合打造独特战术，凭借操作与创意克敌制胜，一路向高塔顶端进发。每局游戏都是全新的挑战，唯有随机应变、奋战到底，掌握更多组合，方能制胜。",
-    "is_free": false,
-    "price": "¥ 88.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "抢先体验"
-    ],
-    "release_date": "2026 年 11 月 27 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3333850"
   }
 ]
