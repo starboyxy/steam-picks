@@ -1,180 +1,182 @@
 [
   {
-    "appid": 5575420,
-    "name": "Put Out The Sun",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796247040",
-    "short_description": "Put Out The Sun 是一款合作增量游戏，工作只有一项，而且相当离谱：扑灭一颗恒星。化身四臂外星人班组登陆太阳，连吐带滋把它浇灭；挖冰、铺传送带、架炮塔，把一切统统自动化，直到最后一丝火光熄灭。支持 1-6 人。",
+    "appid": 5354180,
+    "name": "Ready or Not: The Fifth Gate",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354180/25cf09d7b1a9062ddf81711e4e03541082c76c3c/header.jpg?t=1796332173",
+    "short_description": "黑木码头暴乱平息后，本土警卫队奉命启动部署，LSPD则照常执行勤务。平民人心惶惶，不法分子伺机作乱，他们既担心自身安全，又想趁机捞取好处，对联邦就近期事件展开的调查内情浑然不知。",
     "is_free": false,
-    "price": "¥ 30.60",
-    "original_price": "¥ 36.00",
-    "discount_percent": 15,
-    "genres": [
-      "模拟",
-      "抢先体验"
-    ],
-    "release_date": "2026 年 12 月 2 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5575420"
-  },
-  {
-    "appid": 4264410,
-    "name": "拍点剧场 - STEP THEATER",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264410/97c91cd4d1211c34521f0046b89a3ecca3091767/header_schinese.jpg?t=1796226030",
-    "short_description": "欢迎来到拍点剧场！《拍点剧场》是一款令人心情雀跃的节奏游戏。跟着节拍踏步，让故事不断展开，一起让剧目成功上映吧！快来享受这场可爱又缤纷的故事演出！",
-    "is_free": false,
-    "price": "¥ 22.36",
-    "original_price": "¥ 26.95",
-    "discount_percent": 17,
-    "genres": [
-      "休闲",
-      "独立"
-    ],
-    "release_date": "2026 年 12 月 2 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4264410"
-  },
-  {
-    "appid": 1209970,
-    "name": "无光绝境",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1209970/961a51f0d1a740d42f5b55c988d15aee1ade0ac6/header_schinese.jpg?t=1796253882",
-    "short_description": "《无光绝境》是一款基于开放世界的生存冒险游戏，它将带你探索火星深处的谜团。你可以单人游玩，也可以与朋友进行最多4人的联机合作，共同搜寻失踪的探险队。因地制宜，定制工具，升级基地，甚至可能要接纳变异，从而在这个怪诞的外星世界生存下去。",
-    "is_free": false,
-    "price": "¥ 56.70",
-    "original_price": "¥ 63.00",
-    "discount_percent": 10,
-    "genres": [
-      "动作",
-      "冒险",
-      "休闲",
-      "独立",
-      "角色扮演",
-      "模拟",
-      "抢先体验"
-    ],
-    "release_date": "2026 年 12 月 2 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/1209970"
-  },
-  {
-    "appid": 4544310,
-    "name": "《都市：天际线2》公园探险",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544310/8bf55290e4a427de49903091901332bc85afe9a0/header_schinese.jpg?t=1796220337",
-    "short_description": "用“Park Adventures”建造符合你城市档次的公园。此DLC引入了模块化的城市公园、动物园、自然保护区和游乐园，并配有新地图和超过100个资产。",
-    "is_free": false,
-    "price": "¥ 88.00",
+    "price": "¥ 42.00",
     "original_price": "",
     "discount_percent": 0,
     "genres": [
-      "模拟"
+      "动作",
+      "冒险",
+      "独立"
     ],
-    "release_date": "2026 年 12 月 2 日",
+    "release_date": "2026 年 12 月 3 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4544310"
+    "store_url": "https://store.steampowered.com/app/5354180"
   },
   {
-    "appid": 3714450,
-    "name": "潜渊症 Barotrauma：港以为家扩展包",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3714450/f360c2fb38b5263fdec8dc629bd576476ebe9e52/header_schinese.jpg?t=1796219297",
-    "short_description": "“港以为家”是《Barotrauma》的一个主要扩展包。它包含对前哨站的拥有权、建筑和管理等功能，以及一个神秘的新派系：遗族，他们正在撼动木卫二快乐水手的世界。",
+    "appid": 4200960,
+    "name": "Thief: The Dark Project Remastered",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1796347648",
+    "short_description": "阴影是你的盟友。化身神偷Garrett，重返城市，体验由Nightdive Studios重制的这部经典之作。在这里，信任如奢侈品，每个窃得的秘密都代价不菲，而你，将在此偷窃、潜行，以智取胜。",
     "is_free": false,
-    "price": "¥ 69.30",
-    "original_price": "¥ 77.00",
-    "discount_percent": 10,
+    "price": "¥ 109.00",
+    "original_price": "",
+    "discount_percent": 0,
     "genres": [
       "动作",
-      "独立",
-      "模拟",
-      "策略"
+      "冒险"
     ],
-    "release_date": "2026 年 12 月 2 日",
+    "release_date": "2026 年 12 月 3 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3714450"
+    "store_url": "https://store.steampowered.com/app/4200960"
   },
   {
-    "appid": 4854120,
-    "name": "Ski Lines：滑雪道地图",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854120/cdb7921b71f4e42f019efb55062189e5b5b8fc97/header_schinese.jpg?t=1796166014",
-    "short_description": "Ski Lines 是一款极简风格的策略模拟游戏，你将亲手设计并管理一座不断扩张的滑雪场地图。绘制不同难度的雪道，建造缆车，把车站、山顶、观景点、餐厅、山间小屋和救援点连接起来。随着每天都有新的地点开放、更多滑雪者抵达，交通压力也会持续增加。合理分配有限资源，升级设施，使用造雪机扩展可滑区域，清理树林开辟新路线，并不断重新规划网络、解决拥堵。你能让整座滑雪场顺畅运行多久？每一次新的连接都会改变山上的流动方式，也可能带来意想不到的新瓶颈与挑战。",
+    "appid": 2870790,
+    "name": "浣熊模拟器 / Dumpster Gang",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796320780",
+    "short_description": "至多4人联机，满城作案！翻垃圾桶、顺零食、薅到就是赚到。沙雕物理全程整活，离谱委托接不停——只要小心被抓。今晚，当一只不讲武德的浣熊吧！",
     "is_free": false,
-    "price": "¥ 40.50",
-    "original_price": "¥ 45.00",
-    "discount_percent": 10,
+    "price": "¥ 29.75",
+    "original_price": "¥ 35.00",
+    "discount_percent": 15,
+    "genres": [
+      "动作",
+      "休闲",
+      "独立",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 3 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2870790"
+  },
+  {
+    "appid": 2710920,
+    "name": "Aeterna Lucis",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/3ae36b3a33ff9071e57b1af4ed224c8caacadba8/header.jpg?t=1796320603",
+    "short_description": "《Aeterna Lucis》是我们最纯正的银河恶魔城，也是《Aeterna Noctis》的续作。化身光之女王，探索手绘的广袤互联世界，唤醒全新力量，迎战史诗级 Boss，阻止至高神混沌。",
+    "is_free": false,
+    "price": "¥ 87.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "冒险",
+      "独立",
+      "角色扮演"
+    ],
+    "release_date": "2026 年 12 月 3 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2710920"
+  },
+  {
+    "appid": 3681610,
+    "name": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796317885",
+    "short_description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
+    "is_free": false,
+    "price": "¥ 298.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "冒险",
+      "角色扮演"
+    ],
+    "release_date": "2026 年 12 月 3 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/3681610"
+  },
+  {
+    "appid": 5152560,
+    "name": "Quadrillion Carrots",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1796313682",
+    "short_description": "🥕 在这款第一人称增量游戏中收获多到离谱的胡萝卜！从徒手采收开始，解锁工具、购买机器人。探索广阔的胡萝卜田，抓住曼德拉草，把手工劳作变成自动化采收。🤖",
+    "is_free": false,
+    "price": "¥ 18.70",
+    "original_price": "¥ 22.00",
+    "discount_percent": 15,
     "genres": [
       "休闲",
       "独立",
-      "模拟",
-      "体育",
-      "策略"
+      "模拟"
     ],
-    "release_date": "2026 年 12 月 1 日",
+    "release_date": "2026 年 12 月 3 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4854120"
+    "store_url": "https://store.steampowered.com/app/5152560"
   },
   {
-    "appid": 4414620,
-    "name": "Book Nook",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/1110511aa5a8e7a369a617220f0d384fc3d06154/header.jpg?t=1796252262",
-    "short_description": "在 Book Nook 中，一步一步拼出迷你场景。摆放家具、装饰和细小道具，完成每一个温馨角落。无需压力与计时器，享受所有细节归位时的踏实感，感受每个Book Nook里蕴含的故事。",
+    "appid": 2272360,
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796317720",
+    "short_description": "利用成就感十足的战略玩法，重回这个即时战略游戏系列的根源。指挥四种独特的《Warhammer 40,000》阵营，包含在本系列初次登场的机械修会！在超过 70 个史诗战役任务以及值得一玩再玩的背水一战 (Last Stand)、小规模冲突 (Skirmish) 与多人模式中奋勇杀敌。",
     "is_free": false,
-    "price": "¥ 31.20",
-    "original_price": "¥ 39.00",
-    "discount_percent": 20,
+    "price": "¥ 258.00",
+    "original_price": "",
+    "discount_percent": 0,
     "genres": [
+      "动作",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 3 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2272360"
+  },
+  {
+    "appid": 4084710,
+    "name": "雷曼：传奇再叙",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/e2198126da2104ea410f17afa974b8aa0022c3fc/header_schinese.jpg?t=1796318152",
+    "short_description": "在这部备受喜爱的平台动作游戏重制版中，开启一段视觉焕新、剧情重构的大胆冒险。你可以选择独自闯关，也可以选择最多 4 人游玩的多人模式，探索神秘的新领域，在新音乐关卡中尽情摇摆！",
+    "is_free": false,
+    "price": "¥ 168.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "冒险",
       "休闲"
     ],
-    "release_date": "2026 年 12 月 1 日",
+    "release_date": "2026 年 12 月 3 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4414620"
+    "store_url": "https://store.steampowered.com/app/4084710"
   },
   {
-    "appid": 5061290,
-    "name": "Roll for Order: Sort Every Set!",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061290/34bc2794be3b2c7865c208f6c13e07fea0be9579/header.jpg?t=1796147783",
-    "short_description": "一款温馨的第一人称整理游戏，背景设在杂乱的80年代地下室。寻找散落的数千颗骰子，识别它们所属的套组，并放回正确的展示柜。单人或合作游玩，选择奇幻职业，解锁魔法能力，让整理变得更轻松。",
+    "appid": 4461460,
+    "name": "幻想铁匠铺模拟器",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461460/5509ea5f4625edc27dd1df98d1c4ff976db53ee9/header.jpg?t=1796313570",
+    "short_description": "在这款温馨的奇幻模拟器中成为锻造大师。修复并升级你的工坊，锻造魔法武器和盔甲，制作珠宝，并为强大的装备附魔。无论是单人还是与好友联机，都能享受轻松的制作体验。",
     "is_free": false,
-    "price": "¥ 19.80",
-    "original_price": "¥ 22.00",
-    "discount_percent": 10,
+    "price": "¥ 41.65",
+    "original_price": "¥ 49.00",
+    "discount_percent": 15,
     "genres": [
       "休闲",
       "独立",
       "模拟"
     ],
-    "release_date": "2026 年 12 月 1 日",
+    "release_date": "2026 年 12 月 3 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5061290"
+    "store_url": "https://store.steampowered.com/app/4461460"
   },
   {
-    "appid": 2849750,
-    "name": "KILLDOZER SIMULATOR",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2849750/ae58b32f43efeb8b3f110ddf4958acf89e6cf3c7/header.jpg?t=1796145890",
-    "short_description": "一款俯视角破坏类 Roguelite 游戏。推倒宿怨清单上的每一栋建筑，让热闹的小镇反噬自身：加油站和丙烷罐会炸飞赶来阻止你的义警、警察和士兵。局与局之间，用新的装甲、枪械和挂载打造并改装你的 Killdozer。",
+    "appid": 4556380,
+    "name": "PowerWash Simulator 2 - Barbie™ Pack",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4556380/d913b675c124a8967c7142a09464bf848cb06987/header.jpg?t=1796309603",
+    "short_description": "有了芭比，你就是无限可能™！没想到，“无限可能”里还包括一位高能清洗芭比。跳出条条框框，在这场横跨五个关卡的清洁冒险中，用高能清洗器一路洗遍马里布！冲净泥金汉，让闪闪发亮、洁净如新的塑料重见天日！",
     "is_free": false,
-    "price": "¥ 28.80",
-    "original_price": "¥ 32.00",
-    "discount_percent": 10,
+    "price": "¥ 28.00",
+    "original_price": "",
+    "discount_percent": 0,
     "genres": [
-      "动作",
+      "休闲",
+      "独立",
       "模拟"
     ],
-    "release_date": "2026 年 12 月 1 日",
+    "release_date": "2026 年 12 月 3 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/2849750"
-  },
-  {
-    "appid": 5279840,
-    "name": "SCRAPSCRAP",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a9c8fd60a0024e6875d7c30a2b66dbe996623bd5/header.jpg?t=1796141133",
-    "short_description": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
-    "is_free": false,
-    "price": "¥ 22.40",
-    "original_price": "¥ 28.00",
-    "discount_percent": 20,
-    "genres": [
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 1 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5279840"
+    "store_url": "https://store.steampowered.com/app/4556380"
   }
 ]
