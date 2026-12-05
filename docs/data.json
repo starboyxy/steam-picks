@@ -1,5 +1,113 @@
 [
   {
+    "appid": 5060070,
+    "name": "四圣传奇之沙城风云",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060070/18de337095eebb00624d0bf54852503e80fa8abf/header.jpg?t=1796432191",
+    "short_description": "首款拥有四职业的传奇类MMO RPG：战士近身强攻，法师雷火控场，道士御兽施符，龙枪蓄势破阵。征战跨服远古战场，与各服玩家展开较量，携手行会争夺首领归属与专属战利品。挑战BOSS、收集装备，与结义伙伴共赴沙城风云。",
+    "is_free": true,
+    "price": "免费",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "休闲",
+      "大型多人在线",
+      "角色扮演",
+      "免费开玩",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 12 月 4 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5060070"
+  },
+  {
+    "appid": 4167640,
+    "name": "Horde of Distraction",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/bcfd4c3635ab52967490e84b87761f0229e5dc47/header.jpg?t=1796411132",
+    "short_description": "一款受经典 RPG 启发的放置类成长游戏。与怪物战斗，收集稀有装备，推进庞大的技能树，击败强大的首领",
+    "is_free": false,
+    "price": "¥ 16.98",
+    "original_price": "¥ 28.30",
+    "discount_percent": 40,
+    "genres": [
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2026 年 12 月 4 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4167640"
+  },
+  {
+    "appid": 5427110,
+    "name": "Lost Bitcoin",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796397098",
+    "short_description": "Lost Bitcoin 是一款以巨型废品场为舞台的挖掘与自动化游戏。收集废品、焚烧换取金币、购买升级，并建造一座为你赚钱的工厂。撬开箱子和保险箱，检查每一个U盘，找回你丢失的比特币钱包。",
+    "is_free": false,
+    "price": "¥ 22.40",
+    "original_price": "¥ 28.00",
+    "discount_percent": 20,
+    "genres": [
+      "休闲",
+      "独立",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 4 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5427110"
+  },
+  {
+    "appid": 4018610,
+    "name": "掘地求财：铲友齐上阵",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018610/82c59e651cf049f8c0392d5ad0e7aad3b094c2ef/header_schinese.jpg?t=1796392573",
+    "short_description": "这款在海滩挖洞的极简游戏，现在可以和朋友一起挖了。一起挖洞，收集并出售资源，升级装备，寻找深埋沙下的传说宝藏。 支持1至4名玩家跨平台联机。",
+    "is_free": false,
+    "price": "¥ 25.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 4 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4018610"
+  },
+  {
+    "appid": 5275590,
+    "name": "Dirt Town",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+    "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+    "is_free": false,
+    "price": "¥ 69.60",
+    "original_price": "¥ 87.00",
+    "discount_percent": 20,
+    "genres": [
+      "独立",
+      "模拟",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 12 月 4 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5275590"
+  },
+  {
+    "appid": 4775410,
+    "name": "Jeffrey Eggstein",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775410/e2f485dc158bb5aa00ed41c14c4f51dc5e23c9ea/header.jpg?t=1796440282",
+    "short_description": "Big E 强势回归!夏天在农场干活从来都不轻松,但大家都知道你是最棒的。尽你所能让货品流转不停,让客户满意,把法律挡在门外,一切都会顺顺利利!",
+    "is_free": false,
+    "price": "¥ 22.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "冒险",
+      "休闲"
+    ],
+    "release_date": "2026 年 12 月 4 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4775410"
+  },
+  {
     "appid": 5354180,
     "name": "Ready or Not: The Fifth Gate",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354180/25cf09d7b1a9062ddf81711e4e03541082c76c3c/header.jpg?t=1796332173",
@@ -37,7 +145,7 @@
   {
     "appid": 2870790,
     "name": "浣熊模拟器 / Dumpster Gang",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796320780",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796397053",
     "short_description": "至多4人联机，满城作案！翻垃圾桶、顺零食、薅到就是赚到。沙雕物理全程整活，离谱委托接不停——只要小心被抓。今晚，当一只不讲武德的浣熊吧！",
     "is_free": false,
     "price": "¥ 29.75",
@@ -54,28 +162,9 @@
     "store_url": "https://store.steampowered.com/app/2870790"
   },
   {
-    "appid": 2710920,
-    "name": "Aeterna Lucis",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/3ae36b3a33ff9071e57b1af4ed224c8caacadba8/header.jpg?t=1796320603",
-    "short_description": "《Aeterna Lucis》是我们最纯正的银河恶魔城，也是《Aeterna Noctis》的续作。化身光之女王，探索手绘的广袤互联世界，唤醒全新力量，迎战史诗级 Boss，阻止至高神混沌。",
-    "is_free": false,
-    "price": "¥ 87.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "冒险",
-      "独立",
-      "角色扮演"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/2710920"
-  },
-  {
     "appid": 3681610,
     "name": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796317885",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/912f78bfa7b8bd5e2651c8b7dac980b8fa91c481/header_schinese.jpg?t=1796383469",
     "short_description": "本作是一款RPG，玩家可将“勇者斗恶龙”系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的“怪物大师”，并展开全新的冒险旅程。",
     "is_free": false,
     "price": "¥ 298.00",
@@ -89,94 +178,5 @@
     "release_date": "2026 年 12 月 3 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/3681610"
-  },
-  {
-    "appid": 5152560,
-    "name": "Quadrillion Carrots",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1796313682",
-    "short_description": "🥕 在这款第一人称增量游戏中收获多到离谱的胡萝卜！从徒手采收开始，解锁工具、购买机器人。探索广阔的胡萝卜田，抓住曼德拉草，把手工劳作变成自动化采收。🤖",
-    "is_free": false,
-    "price": "¥ 18.70",
-    "original_price": "¥ 22.00",
-    "discount_percent": 15,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5152560"
-  },
-  {
-    "appid": 2272360,
-    "name": "Warhammer 40,000: Dawn of War IV",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796317720",
-    "short_description": "利用成就感十足的战略玩法，重回这个即时战略游戏系列的根源。指挥四种独特的《Warhammer 40,000》阵营，包含在本系列初次登场的机械修会！在超过 70 个史诗战役任务以及值得一玩再玩的背水一战 (Last Stand)、小规模冲突 (Skirmish) 与多人模式中奋勇杀敌。",
-    "is_free": false,
-    "price": "¥ 258.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "策略"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/2272360"
-  },
-  {
-    "appid": 4084710,
-    "name": "雷曼：传奇再叙",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/e2198126da2104ea410f17afa974b8aa0022c3fc/header_schinese.jpg?t=1796318152",
-    "short_description": "在这部备受喜爱的平台动作游戏重制版中，开启一段视觉焕新、剧情重构的大胆冒险。你可以选择独自闯关，也可以选择最多 4 人游玩的多人模式，探索神秘的新领域，在新音乐关卡中尽情摇摆！",
-    "is_free": false,
-    "price": "¥ 168.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "冒险",
-      "休闲"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4084710"
-  },
-  {
-    "appid": 4461460,
-    "name": "幻想铁匠铺模拟器",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461460/5509ea5f4625edc27dd1df98d1c4ff976db53ee9/header.jpg?t=1796313570",
-    "short_description": "在这款温馨的奇幻模拟器中成为锻造大师。修复并升级你的工坊，锻造魔法武器和盔甲，制作珠宝，并为强大的装备附魔。无论是单人还是与好友联机，都能享受轻松的制作体验。",
-    "is_free": false,
-    "price": "¥ 41.65",
-    "original_price": "¥ 49.00",
-    "discount_percent": 15,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4461460"
-  },
-  {
-    "appid": 4556380,
-    "name": "PowerWash Simulator 2 - Barbie™ Pack",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4556380/d913b675c124a8967c7142a09464bf848cb06987/header.jpg?t=1796309603",
-    "short_description": "有了芭比，你就是无限可能™！没想到，“无限可能”里还包括一位高能清洗芭比。跳出条条框框，在这场横跨五个关卡的清洁冒险中，用高能清洗器一路洗遍马里布！冲净泥金汉，让闪闪发亮、洁净如新的塑料重见天日！",
-    "is_free": false,
-    "price": "¥ 28.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4556380"
   }
 ]
