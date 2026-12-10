@@ -1,170 +1,172 @@
 [
   {
-    "appid": 5591160,
-    "name": "Planet Coaster 2: Mechanical Marvels",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591160/63f9c3816965a1c535688f008a8d9dab2fef54fb/header.jpg?t=1796814123",
-    "short_description": "探索七大工程奇观，每一项都会为游客展现大胆的创新、巧妙的设计和令人难忘的乘坐体验。",
+    "appid": 4452700,
+    "name": "STAGE TOUR",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796885758",
+    "short_description": "Build your band, hit the stage, and go on tour in Stage Tour, the next evolution of music rhythm games. Rock over 90 officially licensed tracks, unlock over 180 authentic Gibson®, Epiphone® and Kramer® guitars, and experience five game modes, including the all-new roguelite Tour Mode.",
     "is_free": false,
-    "price": "¥ 48.00",
-    "original_price": "",
-    "discount_percent": 0,
+    "price": "¥ 153.00",
+    "original_price": "¥ 170.00",
+    "discount_percent": 10,
+    "genres": [
+      "动作"
+    ],
+    "release_date": "2026 年 12 月 9 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4452700"
+  },
+  {
+    "appid": 3797790,
+    "name": "地渊珠宝匠",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/41a604068be112d452850b3e3e23bc9cd461c644/header_schinese.jpg?t=1796899207",
+    "short_description": "在《地渊珠宝匠》这款经营模拟类游戏中，你将继承一家没落的珠宝店，接待地下城市里的各色客人，鉴定并开凿矿石，切割宝石，设计并打造饰品。重振店铺的同时，发掘潜藏在地层深处的可怖隐秘。",
+    "is_free": false,
+    "price": "¥ 48.40",
+    "original_price": "¥ 55.00",
+    "discount_percent": 12,
+    "genres": [
+      "独立",
+      "角色扮演",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 9 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/3797790"
+  },
+  {
+    "appid": 2262630,
+    "name": "Wish Upon A Llama",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/b5c24badf75380c16ae29ff8e5181dfcf256f6b4/header.jpg?t=1796863277",
+    "short_description": "《Wish Upon A Llama》是一款为动物爱好者量身打造的温馨生活模拟RPG！作为羊驼镇的新任牧场主，你将培育并照料这些毛茸茸的可爱伙伴，重新找回小镇与动物之间那份快被遗忘的羁绊。和镇上的居民慢慢熟悉起来，交一群知心好友，说不定还能遇上一段心动的恋情。冒险，就在前方等着你！",
+    "is_free": false,
+    "price": "¥ 63.00",
+    "original_price": "¥ 70.00",
+    "discount_percent": 10,
+    "genres": [
+      "休闲",
+      "独立",
+      "角色扮演",
+      "模拟",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 9 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2262630"
+  },
+  {
+    "appid": 4231210,
+    "name": "Inn Over Your Head",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231210/450c154e896f301b207c81903d618149f0d116bf/header.jpg?t=1796835632",
+    "short_description": "一款增量游戏,你经营一家酒馆,下方藏着致命的秘密。供应麦酒、扩展酒馆、向地牢深处挖掘,用难以抗拒的宝物诱使冒险者走向毁灭。然后收割他们的灵魂,再来一遍。准备好深陷酒馆之中了吗?",
+    "is_free": false,
+    "price": "¥ 35.10",
+    "original_price": "¥ 54.00",
+    "discount_percent": 35,
     "genres": [
       "模拟",
       "策略"
     ],
     "release_date": "2026 年 12 月 9 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5591160"
+    "store_url": "https://store.steampowered.com/app/4231210"
   },
   {
-    "appid": 5296590,
-    "name": "《守望先锋®》开战礼包2026：第6赛季",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296590/a9ca62abb8dcc4118d09d7690f5e0e6805d35bd2/header.jpg?t=1796757377",
-    "short_description": "获取1000守望金币和余烬火魔拉玛刹，在这个赛季强势开局！",
+    "appid": 5487340,
+    "name": "Warframe：Tau 完整组合包",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487340/89632d8512286185c3d683e15e02a39a685d346c/header.jpg?t=1796832878",
+    "short_description": "Tau 星系究竟发生了什么？这款终极组合包将为你揭晓答案，其中包含配音版 Brysko 虚妄外观和 Sentient 最新的武器装备。",
     "is_free": false,
-    "price": "¥ 60.00",
+    "price": "¥ 188.00",
     "original_price": "",
     "discount_percent": 0,
     "genres": [
       "动作",
-      "免费开玩"
-    ],
-    "release_date": "2026 年 12 月 8 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5296590"
-  },
-  {
-    "appid": 5296580,
-    "name": "《守望先锋®》——终极战令礼包2026：第6赛季",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296580/9b3abf03e1f6cddbff58aff97bc34cbcd171c906/header.jpg?t=1796757562",
-    "short_description": "获取《守望先锋》：第6赛季高级战令+20级战令等级直升、2款传奇皮肤、2000守望金币以及更多好礼！",
-    "is_free": false,
-    "price": "¥ 240.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "免费开玩"
-    ],
-    "release_date": "2026 年 12 月 8 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5296580"
-  },
-  {
-    "appid": 4918450,
-    "name": "《失落星船：马拉松》奢享币组合包——乐趣警察[毁灭者]",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918450/b73c42548dd22213c88338971919439c4efd3eb2/header_schinese.jpg?t=1796785040",
-    "short_description": "乐趣警察[毁灭者]组合包延续了对窃取的UESC执法技术的运用，可应对多种交战距离。使用风行者M1T精准步枪对付远距离目标。释放你的毁灭者疾行者外壳，应对近距离威胁。",
-    "is_free": false,
-    "price": "¥ 70.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作"
-    ],
-    "release_date": "2026 年 12 月 8 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4918450"
-  },
-  {
-    "appid": 2716830,
-    "name": "勿惧弦外",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/1a39f85bc549132896b016dc840d162e800bd8ea/header_schinese.jpg?t=1796753503",
-    "short_description": "化身拥有自我意识的吉他，身陷如梦魇般的音乐学院。你需要躲藏、声东击西，在可怕生物的围追堵截中求生。通过调音解开音乐谜题，拼凑出支离破碎的记忆，最终揭开真相。",
-    "is_free": false,
-    "price": "¥ 69.60",
-    "original_price": "¥ 87.00",
-    "discount_percent": 20,
-    "genres": [
-      "动作",
-      "冒险",
-      "独立",
-      "策略",
-      "免费开玩"
-    ],
-    "release_date": "2026 年 12 月 8 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/2716830"
-  },
-  {
-    "appid": 4654240,
-    "name": "Beyond The Blight",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654240/0709aca0a0f0a72a4fbbfe2e9ed93062d857001d/header.jpg?t=1796745963",
-    "short_description": "《Beyond The Blight》是一款第一人称 2.5D 放置类地下城探索游戏。搜刮战利品、强化自身、不断变强，使命只有一个：找到并击败腐化之源。",
-    "is_free": false,
-    "price": "¥ 22.40",
-    "original_price": "¥ 28.00",
-    "discount_percent": 20,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 8 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4654240"
-  },
-  {
-    "appid": 5247570,
-    "name": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5247570/5f9cf9c5b7dca9291c040278d07ded637733e1e2/header.jpg?t=1796804670",
-    "short_description": "《亡者行军》是《战锤40K：行商浪人》的第四个剧情扩展包。全新同伴、全新狂信徒职业，以及一段通往亡舰墓地的旅程——无数失落舰船被困在一颗躁动恒星的轨道上，组成一支永不停息的亡者行列。",
-    "is_free": false,
-    "price": "¥ 68.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "冒险",
-      "独立",
       "角色扮演",
-      "策略"
+      "免费开玩"
     ],
-    "release_date": "2026 年 12 月 8 日",
+    "release_date": "2026 年 12 月 9 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5247570"
+    "store_url": "https://store.steampowered.com/app/5487340"
   },
   {
-    "appid": 5478920,
-    "name": "The Planet Crafter - Magnetaris",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478920/f4a8258a5f625c3afb5467d92a97994e0da28380/header.jpg?t=1796740030",
-    "short_description": "“Magnetaris”将带你踏入一颗未知的行星。这里电风暴肆虐，磁场异常强烈。你需要借助全新的科技和机械，将它稳定下来。无论独自一人还是与好友结伴，你都可以探索这片“磁”力四射的大地，揭开它的秘密，最终让这颗行星重归平衡！",
+    "appid": 5487220,
+    "name": "Warframe：Kullervo Prime Access - 配件包",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487220/b028511a6db4d0b66abe5b38a3465c3b30fceef4/header.jpg?t=1796854991",
+    "short_description": "这款专属配件包内含橄榄枝 Prime 护甲套装、罪偿 Prime 披饰等。仅可通过 Prime Access 限时购买获得。",
     "is_free": false,
-    "price": "¥ 42.00",
+    "price": "¥ 268.00",
     "original_price": "",
     "discount_percent": 0,
     "genres": [
-      "冒险"
+      "动作",
+      "角色扮演",
+      "免费开玩"
     ],
-    "release_date": "2026 年 12 月 8 日",
+    "release_date": "2026 年 12 月 9 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5478920"
+    "store_url": "https://store.steampowered.com/app/5487220"
   },
   {
-    "appid": 5164050,
-    "name": "《猎人：荒野的召唤™》——德克萨斯狩猎保护区",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164050/975012b0bf4f361173ff9344b75361a997ead7aa/header.jpg?t=1796731135",
-    "short_description": "探索德克萨斯狩猎保护区的峡谷、平原、草地与丘陵。猎取种类丰富的鹿角动物和有角物种，打造独具德州风情的战利品收藏。",
+    "appid": 5487230,
+    "name": "Warframe：Kullervo Prime Access - 武器组合包",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487230/a7a67a7cbb3f2b7a1199dbfc4557bdebf394fdc8/header.jpg?t=1796855002",
+    "short_description": "这款专属武器组合包内含锐铁 Prime、金璃剑 Prime 等。仅可通过 Prime Access 限时购买获得。",
     "is_free": false,
-    "price": "¥ 43.20",
-    "original_price": "¥ 48.00",
-    "discount_percent": 10,
+    "price": "¥ 268.00",
+    "original_price": "",
+    "discount_percent": 0,
     "genres": [
-      "冒险",
-      "模拟",
-      "体育"
+      "动作",
+      "角色扮演",
+      "免费开玩"
     ],
-    "release_date": "2026 年 12 月 8 日",
+    "release_date": "2026 年 12 月 9 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5164050"
+    "store_url": "https://store.steampowered.com/app/5487230"
   },
   {
-    "appid": 5614680,
-    "name": "酒鬼女神的酒诡 - 数字画册",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614680/9670bc3f6d2492864242125ded1a35dca84c8c2a/header_schinese.jpg?t=1796730701",
-    "short_description": "《酒鬼女神的酒诡》数字画册。收录66页PDF，以及部分插画和GIF动画。",
+    "appid": 5487240,
+    "name": "Warframe：Kullervo Prime Access - Prime 组合包",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487240/b3275650cabc3b00920fc59cd7c412b6f5afbbf1/header.jpg?t=1796855007",
+    "short_description": "购买此 Prime 组合包立即获得 Kullervo Prime、锐铁 Prime、金璃剑 Prime 等更多精彩物品！",
     "is_free": false,
-    "price": "¥ 24.00",
+    "price": "",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "角色扮演",
+      "免费开玩"
+    ],
+    "release_date": "2026 年 12 月 9 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5487240"
+  },
+  {
+    "appid": 4911450,
+    "name": "shatAAAAp!",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4911450/68cce9f97892d2c2b5b0044330de6265e3b39f81/header.jpg?t=1796910239",
+    "short_description": "困在荒野，动弹不得？没什么大不了！只是千万别让可爱的小动物帮你：那会伤了你的自尊。 组合武器、升级与妄想，把数以百万计的小动物轰飞。",
+    "is_free": false,
+    "price": "¥ 35.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2026 年 12 月 9 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4911450"
+  },
+  {
+    "appid": 5401810,
+    "name": "A Wasteland Full of Cats",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
+    "short_description": "踏上温馨的开放世界寻物之旅，在受《Fallout》启发的世界中进行探险。你可以解救佛菲欧失踪的朋友们、寻访废土经典地点、和同伴组队同行，还能通过哔哔猫咪解开谜团——逐个击破，一次专注一只猫咪。",
+    "is_free": false,
+    "price": "¥ 31.00",
     "original_price": "",
     "discount_percent": 0,
     "genres": [
@@ -172,8 +174,8 @@
       "休闲",
       "独立"
     ],
-    "release_date": "2026 年 12 月 8 日",
+    "release_date": "2026 年 12 月 9 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5614680"
+    "store_url": "https://store.steampowered.com/app/5401810"
   }
 ]
