@@ -1,8 +1,26 @@
 [
   {
+    "appid": 4873130,
+    "name": "MMOS: MMO Simulator",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873130/bf22e7b803782430c50d9fabd553aeb0627ff1f6/header.jpg?t=1797008368",
+    "short_description": "在这款单人经营模拟游戏中打造、运营并亲自游玩你自己的奇幻 MMO。设计世界、职业、战利品和团队副本，然后看着模拟冒险者游玩、组建公会、追逐稀有掉落。让他们持续订阅，亲自以角色身份登录，并在 Steam 创意工坊分享你的 MMO。",
+    "is_free": false,
+    "price": "¥ 36.00",
+    "original_price": "¥ 40.00",
+    "discount_percent": 10,
+    "genres": [
+      "休闲",
+      "独立",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 11 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4873130"
+  },
+  {
     "appid": 4745300,
     "name": "Flightline: Airline Sim",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745300/41108badc829850633ca4c21961264f95aa1b383/header.jpg?t=1796985102",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745300/41108badc829850633ca4c21961264f95aa1b383/header.jpg?t=1797081563",
     "short_description": "Flightline是一款航空公司经营模拟游戏，你的任务是让一家航空公司经得起推敲。开通航线、选择飞机、制定票价，构建一个让乘客在真实市场中自行选择路径的网络。只有整个运营体系配合得当，扩张才会成功。",
     "is_free": false,
     "price": "¥ 65.87",
@@ -36,45 +54,29 @@
     "store_url": "https://store.steampowered.com/app/5478190"
   },
   {
-    "appid": 4413150,
-    "name": "GGST Additional Character 20 - Ragna the Bloodedge",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413150/f2bf4b996dffd0cba8dc0ebcb28112d2ba7497ff/header.jpg?t=1796968650",
-    "short_description": "可以在游戏中使用角色“拉格纳”。同时包含该角色的角色颜色#1～#6、#13～#15。",
+    "appid": 5571410,
+    "name": "SEND MORE MEN",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571410/af923f9cbe0500d1aaf3dbd071d876323a22204d/header.jpg?t=1797018803",
+    "short_description": "一款最多容纳 1000 人同场厮杀的战斗沙盒，每名士兵都会独立思考。从罗马军团到兽人，再到科幻小队，任选任意时代的军队，投入任意战场，看战线坚守或崩溃；也可以接管其中一名士兵，亲自上阵拼杀。",
     "is_free": false,
-    "price": "¥ 38.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4413150"
-  },
-  {
-    "appid": 5524540,
-    "name": "ARK Galaxy Wars",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524540/85d2eaf726d7890cfc74a32d683a54972616b160/header.jpg?t=1796965816",
-    "short_description": "与《ARK Galaxy Wars》一同冲向无垠太空！驾驭重型VTOL运输艇，用生物召回信标将走失坐骑传回基地，换上星际陆战队员动力装甲与步枪皮肤征战深空生存，更有丰富内容等你体验！",
-    "is_free": false,
-    "price": "¥ 141.00",
-    "original_price": "",
-    "discount_percent": 0,
+    "price": "¥ 31.50",
+    "original_price": "¥ 35.00",
+    "discount_percent": 10,
     "genres": [
       "动作",
-      "冒险",
       "独立",
-      "大型多人在线",
-      "角色扮演"
+      "模拟",
+      "策略",
+      "抢先体验"
     ],
     "release_date": "2026 年 12 月 10 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5524540"
+    "store_url": "https://store.steampowered.com/app/5571410"
   },
   {
     "appid": 4738100,
     "name": "10 Million Pixels",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797008738",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797039131",
     "short_description": "挖掘数百万像素，找到那唯一的黄金像素。一款以探索与侵蚀为主题、令人着迷的增量游戏。",
     "is_free": false,
     "price": "¥ 21.00",
@@ -90,59 +92,6 @@
     "release_date": "2026 年 12 月 10 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/4738100"
-  },
-  {
-    "appid": 3164960,
-    "name": "深矿防线",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164960/20f280140be264f93fc6d0caedb9638756e6243c/header_alt_assets_0.jpg?t=1796928468",
-    "short_description": "在这款新颖的Roguelike生存游戏中，你将探索并守卫你的矿洞，抵御一波波怪物袭击。收集管理资源，发掘具有独特效果的设施，与超凡英雄并肩作战，在怪物狂潮中死守阵地直至黎明！",
-    "is_free": false,
-    "price": "¥ 37.70",
-    "original_price": "¥ 58.00",
-    "discount_percent": 35,
-    "genres": [
-      "策略"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3164960"
-  },
-  {
-    "appid": 4411580,
-    "name": "Geareo",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4411580/eac1d0d946dd2bef3964f97d43970c086ae0e381/header.jpg?t=1796927296",
-    "short_description": "真正不会打滑的齿轮，尽在机械发明沙盒！自由使用可调整大小的零件和形状进行建造，挑战物理难题，按照套件说明组装。发挥工程创意，打造精巧的齿轮机械、蒸汽动力系统和功能完整的电路。",
-    "is_free": false,
-    "price": "¥ 49.50",
-    "original_price": "¥ 55.00",
-    "discount_percent": 10,
-    "genres": [
-      "模拟",
-      "抢先体验"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4411580"
-  },
-  {
-    "appid": 3168560,
-    "name": "龙与咖啡厅 Dragon's Brew",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3168560/769f0bf356512c9a6557cd1501454048f1e3b54c/header.jpg?t=1796932647",
-    "short_description": "开始经营你梦想中的桌游咖啡厅吧！烹饪食物、调制饮品、配送订单、收集桌游，打造你的专属小店！",
-    "is_free": false,
-    "price": "¥ 43.20",
-    "original_price": "¥ 54.00",
-    "discount_percent": 20,
-    "genres": [
-      "休闲",
-      "独立",
-      "角色扮演",
-      "模拟",
-      "抢先体验"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3168560"
   },
   {
     "appid": 5458740,
@@ -183,5 +132,57 @@
     "release_date": "2026 年 12 月 10 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/2828020"
+  },
+  {
+    "appid": 4824220,
+    "name": "Meltdown Crew",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1797077048",
+    "short_description": "在这款充满物理混乱的在线合作游戏中，与朋友一起操作一座勉强维持稳定的核反应堆。修复故障系统、控制辐射、熬过停电，并在一切彻底失控前阻止堆芯熔毁。",
+    "is_free": false,
+    "price": "¥ 23.80",
+    "original_price": "¥ 28.00",
+    "discount_percent": 15,
+    "genres": [
+      "动作",
+      "模拟",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4824220"
+  },
+  {
+    "appid": 5643690,
+    "name": "Quickdrive",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/a676965f182de347b37240d7e1e2a3ef97d1b99c/header_schinese.jpg?t=1797030806",
+    "short_description": "在车流中高速穿梭。挑战计时，或与最多 12 名玩家同场竞速。找准最佳走线，避开一切会让本局结束的碰撞。一键重开，马上再来。",
+    "is_free": false,
+    "price": "¥ 24.50",
+    "original_price": "¥ 35.00",
+    "discount_percent": 30,
+    "genres": [
+      "休闲",
+      "独立",
+      "竞速"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5643690"
+  },
+  {
+    "appid": 4462830,
+    "name": "One Billion Ducks",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4462830/ac33b1ef73333668fdfa9491a11564205cb82042/header.jpg?t=1797026889",
+    "short_description": "与忠诚的猎犬伙伴一起，踏上一段不断成长的射鸭之旅。射下稀有鸭子，出售猎物，提升您的能力，收集十亿只鸭子，最终为解决全球饥饿问题贡献一份力量！",
+    "is_free": false,
+    "price": "¥ 20.30",
+    "original_price": "¥ 29.00",
+    "discount_percent": 30,
+    "genres": [
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4462830"
   }
 ]
