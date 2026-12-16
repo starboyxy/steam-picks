@@ -52,24 +52,6 @@
     "store_url": "https://store.steampowered.com/app/5246700"
   },
   {
-    "appid": 5785310,
-    "name": "PAYDAY 3: High-Tech Crimebond",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785310/dad0c84946afe9e8d72da5c22b96f4b1ffbebec9/header.jpg?t=1797343108",
-    "short_description": "装备 High Tech Crimebond 酷炫出击，全新劫匪 Corazón 闪亮登场，带来他的标志性武器、服装套装以及更多内容。",
-    "is_free": false,
-    "price": "¥ 35.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "冒险",
-      "角色扮演"
-    ],
-    "release_date": "2026 年 12 月 15 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5785310"
-  },
-  {
     "appid": 4893850,
     "name": "男性止步！美女公寓的秘密",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/798db1887936a12eb5b3ad38a10b32a5d160d469/header_alt_assets_0_schinese.jpg?t=1797315981",
@@ -141,7 +123,7 @@
   {
     "appid": 3498670,
     "name": "Drink the Ocean",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498670/3ac4056041bcc4ceb93290370fb9865a11c84835/header.jpg?t=1797216715",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498670/3ac4056041bcc4ceb93290370fb9865a11c84835/header.jpg?t=1797377105",
     "short_description": "世界大洋共有 1,335,000,000 km³ 海水。你有一根吸管。开喝吧。一款第一人称增量游戏：喝水、跑厕所、雇帮手、换更大的喝水工具，看着海水一点点退下去。没错，真的能喝到见底。",
     "is_free": false,
     "price": "¥ 22.50",
@@ -172,5 +154,25 @@
     "release_date": "2026 年 12 月 11 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/5478190"
+  },
+  {
+    "appid": 5571410,
+    "name": "SEND MORE MEN",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571410/af923f9cbe0500d1aaf3dbd071d876323a22204d/header.jpg?t=1797018803",
+    "short_description": "一款最多容纳 1000 人同场厮杀的战斗沙盒，每名士兵都会独立思考。从罗马军团到兽人，再到科幻小队，任选任意时代的军队，投入任意战场，看战线坚守或崩溃；也可以接管其中一名士兵，亲自上阵拼杀。",
+    "is_free": false,
+    "price": "¥ 31.50",
+    "original_price": "¥ 35.00",
+    "discount_percent": 10,
+    "genres": [
+      "动作",
+      "独立",
+      "模拟",
+      "策略",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5571410"
   }
 ]
