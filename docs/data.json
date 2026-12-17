@@ -1,20 +1,71 @@
 [
   {
-    "appid": 3793190,
-    "name": "American Truck Simulator - Road Trip: RAM \u0026 Dodge",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3793190/86097d2005080b1600c389f4720f0912b22e09da/header.jpg?t=1797357168",
-    "short_description": "安装《公路旅行：公羊与道奇》DLC，踏上公路之旅吧！",
+    "appid": 4234750,
+    "name": "怪兽公主：集结！超超超生存大战略",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/80f4c280cff985826c6726fb6940860ae4bfd48f/header_schinese.jpg?t=1797474517",
+    "short_description": "探索幻境空间，打倒敌人！存活！直到找出离开的方法。 配合角色特性，从各种武器、能力、道具中做选择，构筑生存的力量。 快节奏的 Roguelike 生存游戏！",
     "is_free": false,
-    "price": "¥ 41.00",
-    "original_price": "",
-    "discount_percent": 0,
+    "price": "¥ 25.20",
+    "original_price": "¥ 28.00",
+    "discount_percent": 10,
+    "genres": [
+      "动作",
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2026 年 12 月 16 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4234750"
+  },
+  {
+    "appid": 4818880,
+    "name": "樱之诗 −于樱之森上飞舞−",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/61b13b00d891a5942a81b4cb80f9679ff09c20d2/header_schinese.jpg?t=1797475390",
+    "short_description": "由SCA-自打造、荣获多项大奖的视觉小说名作终于推出海外版，并以Full HD全高清画质呈现！《樱之诗》描述的是停滞不前的人，与毅然前行的人们的故事。",
+    "is_free": false,
+    "price": "¥ 94.40",
+    "original_price": "¥ 118.00",
+    "discount_percent": 20,
+    "genres": [
+      "冒险"
+    ],
+    "release_date": "2026 年 12 月 16 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4818880"
+  },
+  {
+    "appid": 1459800,
+    "name": "万物工厂",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459800/3a1453dd76373b162be19af64150865c3c7dfc27/header_alt_assets_1.jpg?t=1797444367",
+    "short_description": "从土、水、火、气四种元素开始，观察它们相遇时会发生什么。《Fakutori》是一款休闲自动化游戏，在这里，每一次组合都可能带来新的发现。探索100余种元素，搭建嗡嗡运转的生产线，追寻神秘的“传奇方块”吧！",
+    "is_free": false,
+    "price": "¥ 43.20",
+    "original_price": "¥ 54.00",
+    "discount_percent": 20,
     "genres": [
       "独立",
       "模拟"
     ],
+    "release_date": "2026 年 12 月 16 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/1459800"
+  },
+  {
+    "appid": 4929280,
+    "name": "Act Normal",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797354043",
+    "short_description": "所有人看起来都像NPC，但其中有些是真正的玩家。混入人群，识破其他玩家，在充满混乱的多人游戏模式中斗智斗勇。只需记住一件事：Act Normal.",
+    "is_free": false,
+    "price": "¥ 17.60",
+    "original_price": "¥ 22.00",
+    "discount_percent": 20,
+    "genres": [
+      "休闲",
+      "独立"
+    ],
     "release_date": "2026 年 12 月 15 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3793190"
+    "store_url": "https://store.steampowered.com/app/4929280"
   },
   {
     "appid": 3216520,
@@ -104,75 +155,21 @@
     "store_url": "https://store.steampowered.com/app/3585490"
   },
   {
-    "appid": 5307120,
-    "name": "A Place for Hue",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5307120/49a1683de715c5fe022ab309b38d61457cfd77e2/header.jpg?t=1797259304",
-    "short_description": "一款轻松的单人整理游戏！为 6,000 多块形状、颜色各异的马赛克拼块找到正确位置，重现 30 幅精心手工设计的渐变作品。赚取金币、解锁实用升级，让凌乱的画廊逐渐焕然一新！",
+    "appid": 5499680,
+    "name": "Beer Thirty",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499680/cd83d4c236a8fc90523550d294cc66a55fc32bb1/header.jpg?t=1797256719",
+    "short_description": "身无分文，还被软禁在家？那就在后院开家非法啤酒厂！挖掘原料、酿造啤酒，把酒卖给不太靠谱的顾客，再将小作坊发展成啤酒帝国。单人开干，或叫上3位好友一起折腾。",
     "is_free": false,
-    "price": "¥ 19.80",
-    "original_price": "¥ 22.00",
-    "discount_percent": 10,
+    "price": "¥ 26.25",
+    "original_price": "¥ 35.00",
+    "discount_percent": 25,
     "genres": [
-      "休闲",
+      "动作",
+      "独立",
       "模拟"
     ],
     "release_date": "2026 年 12 月 14 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5307120"
-  },
-  {
-    "appid": 3498670,
-    "name": "Drink the Ocean",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498670/3ac4056041bcc4ceb93290370fb9865a11c84835/header.jpg?t=1797377105",
-    "short_description": "世界大洋共有 1,335,000,000 km³ 海水。你有一根吸管。开喝吧。一款第一人称增量游戏：喝水、跑厕所、雇帮手、换更大的喝水工具，看着海水一点点退下去。没错，真的能喝到见底。",
-    "is_free": false,
-    "price": "¥ 22.50",
-    "original_price": "¥ 25.00",
-    "discount_percent": 10,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 11 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3498670"
-  },
-  {
-    "appid": 5478190,
-    "name": "DeCube",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/ae869f74cd3230858932e432a27a0a2be609127a/header.jpg?t=1796994578",
-    "short_description": "一款令人怀念的增量放置游戏，将整颗星球一路挖掘至地心。挖矿、升级并雇佣矿工，揭开深埋于地底的秘密…",
-    "is_free": false,
-    "price": "¥ 17.10",
-    "original_price": "¥ 19.00",
-    "discount_percent": 10,
-    "genres": [
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 11 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5478190"
-  },
-  {
-    "appid": 5571410,
-    "name": "SEND MORE MEN",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571410/af923f9cbe0500d1aaf3dbd071d876323a22204d/header.jpg?t=1797018803",
-    "short_description": "一款最多容纳 1000 人同场厮杀的战斗沙盒，每名士兵都会独立思考。从罗马军团到兽人，再到科幻小队，任选任意时代的军队，投入任意战场，看战线坚守或崩溃；也可以接管其中一名士兵，亲自上阵拼杀。",
-    "is_free": false,
-    "price": "¥ 31.50",
-    "original_price": "¥ 35.00",
-    "discount_percent": 10,
-    "genres": [
-      "动作",
-      "独立",
-      "模拟",
-      "策略",
-      "抢先体验"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5571410"
+    "store_url": "https://store.steampowered.com/app/5499680"
   }
 ]
