@@ -34,23 +34,6 @@
     "store_url": "https://store.steampowered.com/app/4818880"
   },
   {
-    "appid": 1459800,
-    "name": "万物工厂",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1459800/3a1453dd76373b162be19af64150865c3c7dfc27/header_alt_assets_1.jpg?t=1797444367",
-    "short_description": "从土、水、火、气四种元素开始，观察它们相遇时会发生什么。《Fakutori》是一款休闲自动化游戏，在这里，每一次组合都可能带来新的发现。探索100余种元素，搭建嗡嗡运转的生产线，追寻神秘的“传奇方块”吧！",
-    "is_free": false,
-    "price": "¥ 43.20",
-    "original_price": "¥ 54.00",
-    "discount_percent": 20,
-    "genres": [
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 16 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/1459800"
-  },
-  {
     "appid": 4929280,
     "name": "Act Normal",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797354043",
@@ -103,24 +86,6 @@
     "store_url": "https://store.steampowered.com/app/5246700"
   },
   {
-    "appid": 4893850,
-    "name": "男性止步！美女公寓的秘密",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/798db1887936a12eb5b3ad38a10b32a5d160d469/header_alt_assets_0_schinese.jpg?t=1797315981",
-    "short_description": "※男性止步※ 你是女性专用公寓唯一获准进入的男人！ 影游界女神王涵携手韩国人气演员李妍雨、冬天、金玗炫、张惠至，倾情演绎五位性格迥异的魅力女主！ 遍布公寓的监控摄像头、接连发生的离奇事件，还有身份不明的神秘跟踪狂…… 在心动与危机并存的真人恋爱模拟游戏中，你能否成功揪出跟踪狂，同时俘获她的芳心？",
-    "is_free": false,
-    "price": "¥ 69.30",
-    "original_price": "¥ 77.00",
-    "discount_percent": 10,
-    "genres": [
-      "冒险",
-      "角色扮演",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 14 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4893850"
-  },
-  {
     "appid": 5533400,
     "name": "Dropnauts",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797271287",
@@ -155,21 +120,63 @@
     "store_url": "https://store.steampowered.com/app/3585490"
   },
   {
-    "appid": 5499680,
-    "name": "Beer Thirty",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499680/cd83d4c236a8fc90523550d294cc66a55fc32bb1/header.jpg?t=1797256719",
-    "short_description": "身无分文，还被软禁在家？那就在后院开家非法啤酒厂！挖掘原料、酿造啤酒，把酒卖给不太靠谱的顾客，再将小作坊发展成啤酒帝国。单人开干，或叫上3位好友一起折腾。",
+    "appid": 4738100,
+    "name": "10 Million Pixels",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797342143",
+    "short_description": "挖掘数百万像素，找到那唯一的黄金像素。一款以探索与侵蚀为主题、令人着迷的增量游戏。",
     "is_free": false,
-    "price": "¥ 26.25",
-    "original_price": "¥ 35.00",
+    "price": "¥ 21.00",
+    "original_price": "¥ 28.00",
     "discount_percent": 25,
     "genres": [
-      "动作",
+      "冒险",
+      "休闲",
       "独立",
-      "模拟"
+      "模拟",
+      "策略"
     ],
-    "release_date": "2026 年 12 月 14 日",
+    "release_date": "2026 年 12 月 10 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5499680"
+    "store_url": "https://store.steampowered.com/app/4738100"
+  },
+  {
+    "appid": 5458740,
+    "name": "DataCenter Tycoon",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796921985",
+    "short_description": "打造属于你自己的数据中心，从车库里的一个机柜，到摆满尖端硬件的大厅。亲手布置电力、冷却和网络，保持机器运转，开发产品、挖掘加密货币、推出自己的 AI 平台，或出租算力。可单人游玩，也可与最多三位好友在线合作。",
+    "is_free": false,
+    "price": "¥ 23.40",
+    "original_price": "¥ 39.00",
+    "discount_percent": 40,
+    "genres": [
+      "休闲",
+      "独立",
+      "模拟",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5458740"
+  },
+  {
+    "appid": 2828020,
+    "name": "Citystate Metropolis",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796990855",
+    "short_description": "一款充满创意、脚踏实地、无拘无束的城市建造游戏。精心打造一座城市设计的杰作，一个可持续发展的小镇，或是一座未来主义的大都市。借助程序化生成的建筑、无网格的自由分区和强大的编辑器工具，游戏中的一切皆可定制：这座城市，由你做主。",
+    "is_free": false,
+    "price": "¥ 99.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "休闲",
+      "独立",
+      "模拟",
+      "策略",
+      "免费开玩",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2828020"
   }
 ]
