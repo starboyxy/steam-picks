@@ -1,37 +1,22 @@
 [
   {
-    "appid": 4234750,
-    "name": "怪兽公主：集结！超超超生存大战略",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/80f4c280cff985826c6726fb6940860ae4bfd48f/header_schinese.jpg?t=1797474517",
-    "short_description": "探索幻境空间，打倒敌人！存活！直到找出离开的方法。 配合角色特性，从各种武器、能力、道具中做选择，构筑生存的力量。 快节奏的 Roguelike 生存游戏！",
+    "appid": 5489350,
+    "name": "Galaxy Unwritten",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1797623942",
+    "short_description": "在这款单人太空沙盒游戏中驾驶自己的飞船。战斗、贸易、采矿、回收残骸，用赚来的信用点建立舰队与模块化工厂。搭配舰船装备，登舰夺取敌舰，并使用内置可视化工具制作本地模组。",
     "is_free": false,
-    "price": "¥ 25.20",
-    "original_price": "¥ 28.00",
-    "discount_percent": 10,
+    "price": "¥ 70.00",
+    "original_price": "",
+    "discount_percent": 0,
     "genres": [
       "动作",
-      "休闲",
-      "独立"
+      "独立",
+      "模拟",
+      "策略"
     ],
-    "release_date": "2026 年 12 月 16 日",
+    "release_date": "2026 年 12 月 18 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4234750"
-  },
-  {
-    "appid": 4818880,
-    "name": "樱之诗 −于樱之森上飞舞−",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/61b13b00d891a5942a81b4cb80f9679ff09c20d2/header_schinese.jpg?t=1797475390",
-    "short_description": "由SCA-自打造、荣获多项大奖的视觉小说名作终于推出海外版，并以Full HD全高清画质呈现！《樱之诗》描述的是停滞不前的人，与毅然前行的人们的故事。",
-    "is_free": false,
-    "price": "¥ 94.40",
-    "original_price": "¥ 118.00",
-    "discount_percent": 20,
-    "genres": [
-      "冒险"
-    ],
-    "release_date": "2026 年 12 月 16 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4818880"
+    "store_url": "https://store.steampowered.com/app/5489350"
   },
   {
     "appid": 4929280,
@@ -88,7 +73,7 @@
   {
     "appid": 5533400,
     "name": "Dropnauts",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797271287",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797658100",
     "short_description": "空降一支小队，守住着陆场，看着殖民地在它周围成长起来。你不必事事亲为，连一座建筑都不用亲手摆放。你的士兵会自己找掩体、迂回侧翼、拖回伤员，用他们来守护殖民地。支持单人或 2-4 人合作。",
     "is_free": false,
     "price": "¥ 69.60",
@@ -122,7 +107,7 @@
   {
     "appid": 4738100,
     "name": "10 Million Pixels",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797342143",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797625389",
     "short_description": "挖掘数百万像素，找到那唯一的黄金像素。一款以探索与侵蚀为主题、令人着迷的增量游戏。",
     "is_free": false,
     "price": "¥ 21.00",
@@ -178,5 +163,23 @@
     "release_date": "2026 年 12 月 10 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/2828020"
+  },
+  {
+    "appid": 4824220,
+    "name": "熔毁小队",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1797351055",
+    "short_description": "在这款充满物理混乱的在线合作游戏中，与朋友一起操作一座勉强维持稳定的核反应堆。修复故障系统、控制辐射、熬过停电，并在一切彻底失控前阻止堆芯熔毁。",
+    "is_free": false,
+    "price": "¥ 23.80",
+    "original_price": "¥ 28.00",
+    "discount_percent": 15,
+    "genres": [
+      "动作",
+      "模拟",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4824220"
   }
 ]
