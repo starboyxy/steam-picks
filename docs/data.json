@@ -1,22 +1,22 @@
 [
   {
-    "appid": 5489350,
-    "name": "Galaxy Unwritten",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1797623942",
-    "short_description": "在这款单人太空沙盒游戏中驾驶自己的飞船。战斗、贸易、采矿、回收残骸，用赚来的信用点建立舰队与模块化工厂。搭配舰船装备，登舰夺取敌舰，并使用内置可视化工具制作本地模组。",
+    "appid": 3399660,
+    "name": "Ant Mill Inc",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/8fb96b1c1cb40a304579f16de9d58a844a840653/header.jpg?t=1797690012",
+    "short_description": "喂养蚁巢。壮大蚁群。吞噬世界。一款黑暗风格的即时增量式蚁群游戏，一只蚂蚁终将化作千千万万只。收集食物，升级蚁巢，发现诡异的供品，为生存而战。直面远古饥饿。或成为饥饿本身……",
     "is_free": false,
-    "price": "¥ 70.00",
-    "original_price": "",
-    "discount_percent": 0,
+    "price": "¥ 29.75",
+    "original_price": "¥ 35.00",
+    "discount_percent": 15,
     "genres": [
-      "动作",
+      "休闲",
       "独立",
       "模拟",
       "策略"
     ],
     "release_date": "2026 年 12 月 18 日",
     "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5489350"
+    "store_url": "https://store.steampowered.com/app/3399660"
   },
   {
     "appid": 4929280,
@@ -107,7 +107,7 @@
   {
     "appid": 4738100,
     "name": "10 Million Pixels",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797625389",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797711094",
     "short_description": "挖掘数百万像素，找到那唯一的黄金像素。一款以探索与侵蚀为主题、令人着迷的增量游戏。",
     "is_free": false,
     "price": "¥ 21.00",
