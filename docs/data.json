@@ -1,8 +1,27 @@
 [
   {
+    "appid": 5489350,
+    "name": "Galaxy Unwritten",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1797623942",
+    "short_description": "在这款单人太空沙盒游戏中驾驶自己的飞船。战斗、贸易、采矿、回收残骸，用赚来的信用点建立舰队与模块化工厂。搭配舰船装备，登舰夺取敌舰，并使用内置可视化工具制作本地模组。",
+    "is_free": false,
+    "price": "¥ 70.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "独立",
+      "模拟",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 18 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5489350"
+  },
+  {
     "appid": 3399660,
     "name": "Ant Mill Inc",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/8fb96b1c1cb40a304579f16de9d58a844a840653/header.jpg?t=1797690012",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/8fb96b1c1cb40a304579f16de9d58a844a840653/header.jpg?t=1797803835",
     "short_description": "喂养蚁巢。壮大蚁群。吞噬世界。一款黑暗风格的即时增量式蚁群游戏，一只蚂蚁终将化作千千万万只。收集食物，升级蚁巢，发现诡异的供品，为生存而战。直面远古饥饿。或成为饥饿本身……",
     "is_free": false,
     "price": "¥ 29.75",
@@ -11,8 +30,7 @@
     "genres": [
       "休闲",
       "独立",
-      "模拟",
-      "策略"
+      "模拟"
     ],
     "release_date": "2026 年 12 月 18 日",
     "review_score": "",
@@ -21,7 +39,7 @@
   {
     "appid": 4929280,
     "name": "Act Normal",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797354043",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797798110",
     "short_description": "所有人看起来都像NPC，但其中有些是真正的玩家。混入人群，识破其他玩家，在充满混乱的多人游戏模式中斗智斗勇。只需记住一件事：Act Normal.",
     "is_free": false,
     "price": "¥ 17.60",
@@ -163,23 +181,5 @@
     "release_date": "2026 年 12 月 10 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/2828020"
-  },
-  {
-    "appid": 4824220,
-    "name": "熔毁小队",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1797351055",
-    "short_description": "在这款充满物理混乱的在线合作游戏中，与朋友一起操作一座勉强维持稳定的核反应堆。修复故障系统、控制辐射、熬过停电，并在一切彻底失控前阻止堆芯熔毁。",
-    "is_free": false,
-    "price": "¥ 23.80",
-    "original_price": "¥ 28.00",
-    "discount_percent": 15,
-    "genres": [
-      "动作",
-      "模拟",
-      "策略"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4824220"
   }
 ]
