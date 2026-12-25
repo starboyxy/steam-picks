@@ -1,22 +1,5 @@
 [
   {
-    "appid": 4929280,
-    "name": "Act Normal",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797939431",
-    "short_description": "所有人看起来都像NPC，但其中有些是真正的玩家。混入人群，识破其他玩家，在充满混乱的多人游戏模式中斗智斗勇。只需记住一件事：Act Normal.",
-    "is_free": false,
-    "price": "¥ 17.60",
-    "original_price": "¥ 22.00",
-    "discount_percent": 20,
-    "genres": [
-      "休闲",
-      "独立"
-    ],
-    "release_date": "2026 年 12 月 15 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4929280"
-  },
-  {
     "appid": 3216520,
     "name": "Sandcastle  |  沙堡",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1797358769",
@@ -68,63 +51,6 @@
     "store_url": "https://store.steampowered.com/app/5533400"
   },
   {
-    "appid": 3585490,
-    "name": "Standard Procedures",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
-    "short_description": "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically.",
-    "is_free": false,
-    "price": "¥ 31.50",
-    "original_price": "¥ 35.00",
-    "discount_percent": 10,
-    "genres": [
-      "动作",
-      "休闲",
-      "独立"
-    ],
-    "release_date": "2026 年 12 月 14 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3585490"
-  },
-  {
-    "appid": 4738100,
-    "name": "10 Million Pixels",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797711094",
-    "short_description": "挖掘数百万像素，找到那唯一的黄金像素。一款以探索与侵蚀为主题、令人着迷的增量游戏。",
-    "is_free": false,
-    "price": "¥ 21.00",
-    "original_price": "¥ 28.00",
-    "discount_percent": 25,
-    "genres": [
-      "冒险",
-      "休闲",
-      "独立",
-      "模拟",
-      "策略"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4738100"
-  },
-  {
-    "appid": 5458740,
-    "name": "DataCenter Tycoon",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1798053205",
-    "short_description": "打造属于你自己的数据中心，从车库里的一个机柜，到摆满尖端硬件的大厅。亲手布置电力、冷却和网络，保持机器运转，开发产品、挖掘加密货币、推出自己的 AI 平台，或出租算力。可单人游玩，也可与最多三位好友在线合作。",
-    "is_free": false,
-    "price": "¥ 23.40",
-    "original_price": "¥ 39.00",
-    "discount_percent": 40,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟",
-      "策略"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5458740"
-  },
-  {
     "appid": 2828020,
     "name": "Citystate Metropolis",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796990855",
@@ -146,24 +72,6 @@
     "store_url": "https://store.steampowered.com/app/2828020"
   },
   {
-    "appid": 4824220,
-    "name": "熔毁小队",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1797943324",
-    "short_description": "在这款充满物理混乱的在线合作游戏中，与朋友一起操作一座勉强维持稳定的核反应堆。修复故障系统、控制辐射、熬过停电，并在一切彻底失控前阻止堆芯熔毁。",
-    "is_free": false,
-    "price": "¥ 23.80",
-    "original_price": "¥ 28.00",
-    "discount_percent": 15,
-    "genres": [
-      "动作",
-      "模拟",
-      "策略"
-    ],
-    "release_date": "2026 年 12 月 10 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/4824220"
-  },
-  {
     "appid": 3797790,
     "name": "地渊珠宝匠",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797836689",
@@ -180,5 +88,94 @@
     "release_date": "2026 年 12 月 9 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/3797790"
+  },
+  {
+    "appid": 4150720,
+    "name": "酒鬼女神的酒诡",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1797536596",
+    "short_description": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+    "is_free": false,
+    "price": "¥ 15.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "冒险",
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2026 年 12 月 8 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4150720"
+  },
+  {
+    "appid": 3734220,
+    "name": "末世神枪",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/5a60319590f92352f3598879ffe10f0d98b79a36/header_schinese.jpg?t=1797950496",
+    "short_description": "这款类魂FPS游戏，带你步入传奇美术总监维克多·安东诺夫塑造的末日西部：这片血染黄沙的诡秘蛮荒之地。洞悉猎杀你的怪物，精打细算每一发子弹，用火药与祷文锻造独属于你的战斗风格。无论是单枪匹马还是并肩作战，向西而行吧，枪客，与这片沉沦的国度共赴终局。",
+    "is_free": false,
+    "price": "¥ 159.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "角色扮演"
+    ],
+    "release_date": "2026 年 12 月 7 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/3734220"
+  },
+  {
+    "appid": 5275590,
+    "name": "Dirt Town",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1797984112",
+    "short_description": "体验精彩的物理模拟：推土、伐树、搬石、运碎石，修出自己的道路。开挖矿坑寻找资源，再为越野摩托建一条赛道！赚钱购买更多设备。支持最多 4 人联机。",
+    "is_free": false,
+    "price": "¥ 87.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "独立",
+      "模拟",
+      "抢先体验"
+    ],
+    "release_date": "2026 年 12 月 4 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5275590"
+  },
+  {
+    "appid": 2870790,
+    "name": "浣熊模拟器 / Dumpster Gang",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796397053",
+    "short_description": "至多4人联机，满城作案！翻垃圾桶、顺零食、薅到就是赚到。沙雕物理全程整活，离谱委托接不停——只要小心被抓。今晚，当一只不讲武德的浣熊吧！",
+    "is_free": false,
+    "price": "¥ 35.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "休闲",
+      "独立",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 3 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2870790"
+  },
+  {
+    "appid": 2272360,
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1797861289",
+    "short_description": "利用成就感十足的战略玩法，重回这个即时战略游戏系列的根源。指挥四种独特的《Warhammer 40,000》阵营，包含在本系列初次登场的机械修会！在超过 70 个史诗战役任务以及值得一玩再玩的背水一战 (Last Stand)、小规模冲突 (Skirmish) 与多人模式中奋勇杀敌。",
+    "is_free": false,
+    "price": "¥ 258.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 3 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/2272360"
   }
 ]
