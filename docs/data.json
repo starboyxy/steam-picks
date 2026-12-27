@@ -1,5 +1,22 @@
 [
   {
+    "appid": 4929280,
+    "name": "Act Normal",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797939431",
+    "short_description": "所有人看起来都像NPC，但其中有些是真正的玩家。混入人群，识破其他玩家，在充满混乱的多人游戏模式中斗智斗勇。只需记住一件事：Act Normal.",
+    "is_free": false,
+    "price": "¥ 17.60",
+    "original_price": "¥ 22.00",
+    "discount_percent": 20,
+    "genres": [
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2026 年 12 月 15 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4929280"
+  },
+  {
     "appid": 3216520,
     "name": "Sandcastle  |  沙堡",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1797358769",
@@ -37,7 +54,7 @@
   {
     "appid": 5533400,
     "name": "Dropnauts",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797658100",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1798341222",
     "short_description": "空降一支小队，守住着陆场，看着殖民地在它周围成长起来。你不必事事亲为，连一座建筑都不用亲手摆放。你的士兵会自己找掩体、迂回侧翼、拖回伤员，用他们来守护殖民地。支持单人或 2-4 人合作。",
     "is_free": false,
     "price": "¥ 69.60",
@@ -108,6 +125,22 @@
     "store_url": "https://store.steampowered.com/app/3797790"
   },
   {
+    "appid": 5575420,
+    "name": "Put Out The Sun",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796827157",
+    "short_description": "Put Out The Sun 是一款合作增量游戏，工作只有一项，而且相当离谱：扑灭一颗恒星。化身四臂外星人班组登陆太阳，连吐带滋把它浇灭；挖冰、铺传送带、架炮塔，把一切统统自动化，直到最后一丝火光熄灭。支持 1-6 人。",
+    "is_free": false,
+    "price": "¥ 36.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 9 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5575420"
+  },
+  {
     "appid": 4150720,
     "name": "酒鬼女神的酒诡",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/20a0f0a6f33f028e6879ac73efccc9cd506e0589/header_schinese.jpg?t=1797536596",
@@ -126,23 +159,6 @@
     "store_url": "https://store.steampowered.com/app/4150720"
   },
   {
-    "appid": 3734220,
-    "name": "末世神枪",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/5a60319590f92352f3598879ffe10f0d98b79a36/header_schinese.jpg?t=1797950496",
-    "short_description": "这款类魂FPS游戏，带你步入传奇美术总监维克多·安东诺夫塑造的末日西部：这片血染黄沙的诡秘蛮荒之地。洞悉猎杀你的怪物，精打细算每一发子弹，用火药与祷文锻造独属于你的战斗风格。无论是单枪匹马还是并肩作战，向西而行吧，枪客，与这片沉沦的国度共赴终局。",
-    "is_free": false,
-    "price": "¥ 159.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "角色扮演"
-    ],
-    "release_date": "2026 年 12 月 7 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3734220"
-  },
-  {
     "appid": 5275590,
     "name": "Dirt Town",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1797984112",
@@ -159,24 +175,5 @@
     "release_date": "2026 年 12 月 4 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/5275590"
-  },
-  {
-    "appid": 2870790,
-    "name": "浣熊模拟器 / Dumpster Gang",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796397053",
-    "short_description": "至多4人联机，满城作案！翻垃圾桶、顺零食、薅到就是赚到。沙雕物理全程整活，离谱委托接不停——只要小心被抓。今晚，当一只不讲武德的浣熊吧！",
-    "is_free": false,
-    "price": "¥ 35.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "动作",
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/2870790"
   }
 ]
