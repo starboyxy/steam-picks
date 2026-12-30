@@ -5,9 +5,9 @@
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1797358769",
     "short_description": "沐浴在热带海岸的微温阳光下，静下心来筑起宏伟的沙堡。挖掘护城河，高筑城墙与塔楼，再用些许浮木、卵石、贝壳与海藻点缀一番，平缓的潮汐与轻柔的海浪加上治愈的色彩，让每一次建造都成为宁静放松的时刻。",
     "is_free": false,
-    "price": "¥ 17.50",
-    "original_price": "¥ 25.00",
-    "discount_percent": 30,
+    "price": "¥ 25.00",
+    "original_price": "",
+    "discount_percent": 0,
     "genres": [
       "休闲",
       "独立",
@@ -37,7 +37,7 @@
   {
     "appid": 2828020,
     "name": "Citystate Metropolis",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796990855",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1798543204",
     "short_description": "一款充满创意、脚踏实地、无拘无束的城市建造游戏。精心打造一座城市设计的杰作，一个可持续发展的小镇，或是一座未来主义的大都市。借助程序化生成的建筑、无网格的自由分区和强大的编辑器工具，游戏中的一切皆可定制：这座城市，由你做主。",
     "is_free": false,
     "price": "¥ 99.00",
@@ -129,6 +129,24 @@
     "store_url": "https://store.steampowered.com/app/2870790"
   },
   {
+    "appid": 5152560,
+    "name": "Quadrillion Carrots",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1798546286",
+    "short_description": "🥕 在这款第一人称增量游戏中收获多到离谱的胡萝卜！从徒手采收开始，解锁工具、购买机器人。探索广阔的胡萝卜田，抓住曼德拉草，把手工劳作变成自动化采收。🤖",
+    "is_free": false,
+    "price": "¥ 22.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "休闲",
+      "独立",
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 3 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5152560"
+  },
+  {
     "appid": 2272360,
     "name": "Warhammer 40,000: Dawn of War IV",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1797861289",
@@ -141,14 +159,14 @@
       "动作",
       "策略"
     ],
-    "release_date": "2026 年 12 月 3 日",
+    "release_date": "2026 年 12 月 4 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/2272360"
   },
   {
     "appid": 5279840,
     "name": "哐哐拆 （SCRAPSCRAP）",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1798596018",
     "short_description": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
     "is_free": false,
     "price": "¥ 28.00",
@@ -160,23 +178,5 @@
     "release_date": "2026 年 12 月 1 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/5279840"
-  },
-  {
-    "appid": 5472080,
-    "name": "SHRED A BILLION",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1797741525",
-    "short_description": "SHRED A BILLION是一款关于钱山的第一人称增量游戏！徒手抓钞票，用水桶舀钱，不断升级，把十亿美元统统喂进碎钞机。只剩9亿9999万9999张钞票了！",
-    "is_free": false,
-    "price": "¥ 25.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 11 月 24 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5472080"
   }
 ]
