@@ -1,23 +1,5 @@
 [
   {
-    "appid": 3216520,
-    "name": "Sandcastle  |  沙堡",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1797358769",
-    "short_description": "沐浴在热带海岸的微温阳光下，静下心来筑起宏伟的沙堡。挖掘护城河，高筑城墙与塔楼，再用些许浮木、卵石、贝壳与海藻点缀一番，平缓的潮汐与轻柔的海浪加上治愈的色彩，让每一次建造都成为宁静放松的时刻。",
-    "is_free": false,
-    "price": "¥ 25.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 15 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/3216520"
-  },
-  {
     "appid": 5246700,
     "name": "Defilade",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
@@ -37,7 +19,7 @@
   {
     "appid": 2828020,
     "name": "Citystate Metropolis",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1798543204",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1798640241",
     "short_description": "一款充满创意、脚踏实地、无拘无束的城市建造游戏。精心打造一座城市设计的杰作，一个可持续发展的小镇，或是一座未来主义的大都市。借助程序化生成的建筑、无网格的自由分区和强大的编辑器工具，游戏中的一切皆可定制：这座城市，由你做主。",
     "is_free": false,
     "price": "¥ 99.00",
@@ -72,6 +54,22 @@
     "release_date": "2026 年 12 月 9 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/3797790"
+  },
+  {
+    "appid": 5575420,
+    "name": "Put Out The Sun",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796827157",
+    "short_description": "Put Out The Sun 是一款合作增量游戏，工作只有一项，而且相当离谱：扑灭一颗恒星。化身四臂外星人班组登陆太阳，连吐带滋把它浇灭；挖冰、铺传送带、架炮塔，把一切统统自动化，直到最后一丝火光熄灭。支持 1-6 人。",
+    "is_free": false,
+    "price": "¥ 36.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "模拟"
+    ],
+    "release_date": "2026 年 12 月 9 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5575420"
   },
   {
     "appid": 4150720,
@@ -159,7 +157,7 @@
       "动作",
       "策略"
     ],
-    "release_date": "2026 年 12 月 4 日",
+    "release_date": "2026 年 12 月 3 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/2272360"
   },
