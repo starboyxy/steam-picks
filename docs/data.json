@@ -38,6 +38,24 @@
     "store_url": "https://store.steampowered.com/app/2828020"
   },
   {
+    "appid": 4824220,
+    "name": "熔毁小队",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1797943324",
+    "short_description": "在这款充满物理混乱的在线合作游戏中，与朋友一起操作一座勉强维持稳定的核反应堆。修复故障系统、控制辐射、熬过停电，并在一切彻底失控前阻止堆芯熔毁。",
+    "is_free": false,
+    "price": "¥ 28.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "模拟",
+      "策略"
+    ],
+    "release_date": "2026 年 12 月 10 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/4824220"
+  },
+  {
     "appid": 3797790,
     "name": "地渊珠宝匠",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797836689",
@@ -125,24 +143,6 @@
     "release_date": "2026 年 12 月 3 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/2870790"
-  },
-  {
-    "appid": 5152560,
-    "name": "Quadrillion Carrots",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1798546286",
-    "short_description": "🥕 在这款第一人称增量游戏中收获多到离谱的胡萝卜！从徒手采收开始，解锁工具、购买机器人。探索广阔的胡萝卜田，抓住曼德拉草，把手工劳作变成自动化采收。🤖",
-    "is_free": false,
-    "price": "¥ 22.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "休闲",
-      "独立",
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 3 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5152560"
   },
   {
     "appid": 2272360,
