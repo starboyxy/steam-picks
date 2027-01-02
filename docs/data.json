@@ -1,5 +1,23 @@
 [
   {
+    "appid": 5402540,
+    "name": "UNFIT",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402540/7df4f0805aa6a207703549068af649ea09481e1e/header.jpg?t=1798793962",
+    "short_description": "2–8 人派对游戏，你最大的敌人就是你的朋友。超过 40 个短小又致命的挑战：推人、坑人、骗人，活下去。最后只有一个人能赢。",
+    "is_free": false,
+    "price": "¥ 33.00",
+    "original_price": "",
+    "discount_percent": 0,
+    "genres": [
+      "动作",
+      "休闲",
+      "独立"
+    ],
+    "release_date": "2027 年 1 月 1 日",
+    "review_score": "",
+    "store_url": "https://store.steampowered.com/app/5402540"
+  },
+  {
     "appid": 5246700,
     "name": "Defilade",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
@@ -160,21 +178,5 @@
     "release_date": "2026 年 12 月 3 日",
     "review_score": "",
     "store_url": "https://store.steampowered.com/app/2272360"
-  },
-  {
-    "appid": 5279840,
-    "name": "哐哐拆 （SCRAPSCRAP）",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1798596018",
-    "short_description": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
-    "is_free": false,
-    "price": "¥ 28.00",
-    "original_price": "",
-    "discount_percent": 0,
-    "genres": [
-      "模拟"
-    ],
-    "release_date": "2026 年 12 月 1 日",
-    "review_score": "",
-    "store_url": "https://store.steampowered.com/app/5279840"
   }
 ]
